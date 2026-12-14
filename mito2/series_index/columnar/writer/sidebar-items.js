@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["BLOCK_BYTE_BUDGET"],"struct":["ColumnarWriter","SeriesBlock"]};

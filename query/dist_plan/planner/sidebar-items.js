@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["SimplifiedPartitionExpr"],"fn":["partition_column_types","physical_regions_disjoint","regions_series_disjoint","simplify_metric_partition_expr","simplify_metric_partitions","table_series_disjoint"],"struct":["DistExtensionPlanner","MergeSortExtensionPlanner","TableScanExtractor"]};
